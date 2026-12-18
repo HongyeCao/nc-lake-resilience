@@ -1,9 +1,11 @@
+[![Dataset DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25386658.svg)](https://doi.org/10.5281/zenodo.25386658) [![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25386865.svg)](https://doi.org/10.5281/zenodo.25386865)
+
 # Thermal legacies shape global lake clarity recovery after extreme rainstorms
 
 Official reproducible code, statistical pipeline, data dictionary, and *Nature Portfolio* Reporting Summary accompanying the manuscript:
 
 > **Title:** *Thermal legacies shape global lake clarity recovery after extreme rainstorms*
-> **Target Journal:** *Nature Communications* (Earth and Environmental Sciences)
+> 
 > **License:** MIT License (code); CC-BY-4.0 (derived summary tables and Source Data)
 
 ## Scientific Overview
