@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+credentials
+*.parquet
+*.feather
+*.nc
+*.tif
+data_raw/
+data_proc/
+.DS_Store
