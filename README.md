@@ -2,7 +2,7 @@
 
 # Thermal legacies shape global lake clarity recovery after extreme rainstorms
 
-Official reproducible code, statistical pipeline, data dictionary, and *Nature Portfolio* Reporting Summary accompanying the manuscript:
+Official reproducible code, statistical pipeline, data dictionary, and *publication-grade* reproducibility metadata accompanying the manuscript:
 
 > **Title:** *Thermal legacies shape global lake clarity recovery after extreme rainstorms*
 > 
@@ -45,9 +45,8 @@ This repository couples **1,357,928** ice-free pure-water MODIS Terra (`MOD09A1`
 ├── manuscript/                             # Zero-drift LaTeX source (main, SI, cover letter, macros, bib)
 ├── outputs/submission_package/             # Compiled PDFs, Source_Data.xlsx, Crossref-verified references.bib
 ├── manifests/                              # SHA-256 provenance manifests for every pipeline stage
-└── release_package/                        # README, REPRODUCIBILITY, DATA_DICTIONARY & Reporting Summary
+└── release_package/                        # README, REPRODUCIBILITY, DATA_DICTIONARY & reproducibility metadata
 ```
 
 ## Quickstart Verification
 
-See [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) for full end-to-end instructions, [`DATA_DICTIONARY.md`](DATA_DICTIONARY.md) for physical units and field definitions across derived Parquet files and `Source_Data.xlsx`, and [`Nature_Reporting_Summary_Draft.md`](Nature_Reporting_Summary_Draft.md) for the pre-filled *Nature Portfolio* Reporting Summary.

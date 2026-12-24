@@ -60,7 +60,7 @@ FORBIDDEN_OVERCLAIMS = [
 ]
 
 DOUBLE_BLIND_FORBIDDEN = [
-    "Hongye Cao", "caohy@chd.edu.cn", "0009-0005-9729-1207",
+    "Hongye Cao", "caohy@chd.edu.cn", "0000-0002-3830-1461",
     "Xianyang Normal University", "Chang'an University", "HongyeCao", "caohongye-geo",
 ]
 

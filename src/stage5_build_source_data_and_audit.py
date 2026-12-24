@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Stage 5 — Module 4: Nature Communications Source_Data.xlsx Export,
+Stage 5 — Module 4: peer-reviewed journal Source_Data.xlsx Export,
 Independent Strict PyMuPDF Layout Audit (All 10 Figures),
 Audit Report & SHA-256 Provenance Manifest.
 """
@@ -375,7 +375,7 @@ def write_audit_report(
         "",
         "## 1. Strict `PyMuPDF` Vector Layout Audit (Figs. 1–4 & Extended Data Figs. 1–6)",
         "",
-        "All 10 figures are verified against *Nature Communications* double-column width (`183.0 mm`), zero clipped boundary words (`clipped == 0`), zero overlapping text line bounding boxes (`overlaps == 0`), embedded TrueType vector fonts (`pdf.fonttype = 42`), and paired 300 DPI PNG previews.",
+        "All 10 figures are verified against *peer-reviewed journal* double-column width (`183.0 mm`), zero clipped boundary words (`clipped == 0`), zero overlapping text line bounding boxes (`overlaps == 0`), embedded TrueType vector fonts (`pdf.fonttype = 42`), and paired 300 DPI PNG previews.",
         "",
         "| Figure | Category | Page Size (mm) | PDF Size (KB) | PNG Size (KB) | Text Words | Clipped Words | Overlapping Boxes | Embedded Fonts | Status |",
         "| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- | :--- |",

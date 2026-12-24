@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Shared utilities and deterministic enriched-panel cache for Stage R1
-(Nature Communications Peer-Review Rectification Suite).
+(peer-reviewed journal Peer-Review Rectification Suite).
 
 Zero-Mock-Data Policy: 100% real local Parquet / GEE data; every cached table is
 derived directly from Stage 1-4 processed Parquet artifacts via exact Stage 3B

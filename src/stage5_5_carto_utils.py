@@ -3,7 +3,7 @@
 Stage 5.5 Cartographic Craftsmanship & Scientific Visualization Engine.
 
 Implements:
-  - Nature Portfolio double-column (183 mm) typography & Morandi colorblind-safe palettes.
+  - publication-grade double-column (183 mm) typography & Morandi colorblind-safe palettes.
   - High-craft Equal-Earth / Robinson global maps with Natural Earth 50m land (#F3F2EE),
     pale ocean (#ECF2F7), 50m river network (#B5C7DA, 0.30 pt), coastlines (#4A5568, 0.45 pt),
     country borders (#CFD6DE, 0.25 pt), and ultra-fine 30-deg graticules.

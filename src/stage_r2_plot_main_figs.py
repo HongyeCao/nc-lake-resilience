@@ -2,7 +2,7 @@
 """
 Stage R2 — Module R2.2: Six Rectified Full-Width Map + Statistical Evidence Main Figures
 ========================================================================================
-Renders Figs. 1–6 at exact 183 mm double-column Nature Communications width:
+Renders Figs. 1–6 at exact 183 mm double-column peer-reviewed journal width:
   - Upper 55–65%: Full-width Equal-Earth global map with Natural Earth 50m rivers/coastlines,
     strictly unextrapolated populated cells (no smoothed bleeding into blank land).
   - Lower 35–45%: Peer-review-rectified core statistical evidence panels (zero mock data,

@@ -2,7 +2,7 @@
 """
 Stage R3B — Module R3B.2: Six Upgraded Main Figures ("Statistical Evidence Cabin Expansion")
 ============================================================================================
-Preserves exact 183 mm double-column Nature Communications width and Equal-Earth cartography
+Preserves exact 183 mm double-column peer-reviewed journal width and Equal-Earth cartography
 while implementing all Stage R3B layout & statistical precision upgrades:
   - Fig. 1: Expanded panel 1c & larger legend/callout fonts; callout updated to
             "Null reproduces 96.8% of fixed-threshold trend".

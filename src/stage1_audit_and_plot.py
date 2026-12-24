@@ -169,7 +169,7 @@ def make_stage1_qc_figure(
     mech_stats: dict[str, Any],
 ) -> dict[str, Any]:
     """
-    Generate publication-grade 3-panel Nature Communications QC figure:
+    Generate publication-grade 3-panel peer-reviewed journal QC figure:
       a: Global spatial distribution of stratified pure-water-core lakes colored by
          true HydroSHEDS/LakeATLAS upstream watershed natural vegetation (ws_nat_veg_frac),
          with Stage 0 AquaSat calibration & GLORIA cross-continental lakes marked.

@@ -87,7 +87,7 @@ N_DAYS_EXPECTED = (END_DATE - START_DATE).days + 1  # 8401
 DRY_DAY_THRESH_MM = 1.0  # WMO/ETCCDI standard dry day (< 1.0 mm/day)
 DRY_BG_P14_THRESH_MM = 15.0  # Dry antecedent 14-day background (< 15 mm)
 
-# Nature Portfolio palette (SPEC.md §2.6)
+# publication-grade palette (SPEC.md §2.6)
 COL_ISO = "#4E79A7"   # Muted slate blue
 COL_CMP = "#C85A53"   # Warm terracotta
 COL_BUF = "#59A14F"   # Sage green
@@ -1563,7 +1563,7 @@ def audit_pdf_bboxes(pdf_path: Path, png_path: Path) -> dict[str, Any]:
 
 
 # ---------------------------------------------------------------------------
-# 4-Panel Diagnostic Figure (Nature Communications 183 mm double-column)
+# 4-Panel Diagnostic Figure (peer-reviewed journal 183 mm double-column)
 # ---------------------------------------------------------------------------
 
 def make_stage3a_figure(d1: dict[str, Any], d2: dict[str, Any], d3: dict[str, Any], d4: dict[str, Any]) -> dict[str, Any]:

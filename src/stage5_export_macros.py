@@ -60,7 +60,7 @@ def fmt_dec(v: float, nd: int = 2, signed: bool = False) -> str:
 
 
 def fmt_p_latex(p: float) -> str:
-    """Format p-value cleanly for Nature Communications LaTeX prose."""
+    """Format p-value cleanly for peer-reviewed journal LaTeX prose."""
     if p == 0.0 or p < 1e-16:
         return r"< 10^{-16}"
     if p < 0.001:

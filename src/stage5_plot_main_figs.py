@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Stage 5 — Module 2: Nature Communications Publication-Grade Main Figures (Figs. 1–4).
+Stage 5 — Module 2: peer-reviewed journal Publication-Grade Main Figures (Figs. 1–4).
 
 Specifications:
   - Double-column width = 183 mm (7.2047 in) for all 4 main figures.

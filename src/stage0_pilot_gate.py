@@ -4,7 +4,7 @@ Stage 0 Steps 4 & 5: Within-Lake Counterfactual Event Identification,
 Dual-Calibration Recovery Lag Testing (Longitudinal FE/MixedLM + Interval-Censored Survival),
 H2/H3 Buffer Gradient Exploration, Diagnostic Report, and PyMuPDF-Audited Vector Figure.
 
-Strictly adheres to SPEC.md (Zero-Mock-Data, Fail-Fast, Nature Portfolio Aesthetics, PyMuPDF audit).
+Strictly adheres to SPEC.md (Zero-Mock-Data, Fail-Fast, publication-grade Aesthetics, PyMuPDF audit).
 """
 
 from __future__ import annotations
@@ -56,7 +56,7 @@ POST_MAX_DAY = 45
 SHOCK_END_DAY = 15
 RECOVERY_THRESHOLD = -0.10  # Delta Z_SD^* >= -0.10 considered recovered to pre-storm seasonal baseline
 
-# Colorblind-safe Nature Portfolio palette from SPEC.md §2.6
+# Colorblind-safe publication-grade palette from SPEC.md §2.6
 COL_ISO = "#4E79A7"   # Muted slate blue (Isolated rainstorm)
 COL_CMP = "#C85A53"   # Warm terracotta (Compound heatwave-rainstorm)
 COL_BUF = "#59A14F"   # Sage green (Watershed natural buffer)
@@ -876,7 +876,7 @@ def run_specification(
 def make_diagnostic_figure(baseline: dict[str, Any]) -> dict[str, Any]:
     """
     Generate outputs/figures/stage0_pilot_recovery_curve.pdf (+ 300 DPI PNG)
-    following Nature Portfolio standards (SPEC.md §2.6) and run automated PyMuPDF bbox audit.
+    following publication-grade standards (SPEC.md §2.6) and run automated PyMuPDF bbox audit.
     """
     plt.rcParams.update(
         {

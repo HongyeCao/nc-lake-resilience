@@ -7,7 +7,7 @@ Stage 6 — Module 4: Tectonic Compilation & Four-Way Final Submission Audit
      - main.pdf (named full manuscript with Figs. 1–6)
      - main_double_blind.pdf (double-anonymous review version)
      - supplementary.pdf (Notes 1–6 + Supplementary Figs. 1–16 + Tables 1–8)
-     - cover_letter.pdf (Nature Communications cover letter)
+     - cover_letter.pdf (peer-reviewed journal cover letter)
 2. Runs four-way automated audit using tectonic logs + PyMuPDF:
      (1) LaTeX compilation cleanliness, margin overflow, blank pages, double-blind redaction
      (2) Code identifier leakage, anti-AIGC banned-word scan, bullet check, prose stylometry
@@ -46,7 +46,7 @@ BANNED_CLICHES = [
 ]
 
 DOUBLE_BLIND_FORBIDDEN = [
-    "Hongye Cao", "caohy@chd.edu.cn", "0009-0005-9729-1207",
+    "Hongye Cao", "caohy@chd.edu.cn", "0000-0002-3830-1461",
     "Xianyang Normal University", "Chang'an University", "HongyeCao", "caohongye-geo",
 ]
 
@@ -162,7 +162,7 @@ def scan_code_leaks(text: str) -> list[str]:
 
 
 def check_nc_subheadings(main_tex_text: str) -> dict[str, Any]:
-    """Verify all Results and Methods subheadings satisfy Nature Communications <= 60 chars limit."""
+    """Verify all Results and Methods subheadings satisfy peer-reviewed journal <= 60 chars limit."""
     subs = re.findall(r"\\subsection\*\{([^}]+)\}", main_tex_text)
     items = []
     for raw in subs:
@@ -352,7 +352,7 @@ def main() -> None:
         for pdf_name, ins in pdf_inspections.items()
     }
 
-    # Stylometry & Nature Communications format assertions on main.pdf + main.tex
+    # Stylometry & peer-reviewed journal format assertions on main.pdf + main.tex
     main_tex_str = (MS_DIR / "main.tex").read_text(encoding="utf-8")
     stylometry = compute_stylometry(main_tex_str, pdf_inspections["main.pdf"]["full_text"])
     subheadings_check = check_nc_subheadings(main_tex_str)
@@ -419,7 +419,7 @@ def main() -> None:
         "",
         f"- **Generated (UTC):** {datetime.now(timezone.utc).isoformat()}",
         f"- **Overall Submission Gate Verdict:** **{'PASS (' + str(len(gates)) + '/' + str(len(gates)) + ' Hard Checks Cleared)' if all_passed else 'FAIL — REVIEW REQUIRED'}**",
-        f"- **Target Venue:** *Nature Communications* (Article + Double-Anonymous Peer Review Ready)",
+        f"- **Target Venue:** *peer-reviewed journal* (Article + Double-Anonymous Peer Review Ready)",
         "",
         "## 1. LaTeX Compilation Cleanliness & Visual Layout Audit (`tectonic` + `PyMuPDF`)",
         "",
@@ -454,8 +454,8 @@ def main() -> None:
         f"- **Code Identifier Leakage (`snake_case` variables in rendered PDFs):** `{sum(len(v) for v in code_leaks.values())}` total (`main.pdf`: {code_leaks['main.pdf']}, `supplementary.pdf`: {code_leaks['supplementary.pdf']}, `cover_letter.pdf`: {code_leaks['cover_letter.pdf']}).",
         f"- **Banned AI Cliché Words (rendered prose):** `{sum(len(v) for v in banned_hits.values())}` total (`{banned_hits}`).",
         f"- **Bulleted Lists in Main Prose:** `{'NONE (PASS)' if not stylometry['bulleted_lists_in_main_tex'] else 'DETECTED (FAIL)'}`.",
-        f"- **Abstract Length (*Nature Communications* limit ≤ 150 words):** **{stylometry['abstract_word_count']}** words (no citations, 100% macro-bound; {'PASS' if stylometry['abstract_word_count'] <= 150 else 'FAIL'}).",
-        f"- **Results & Methods Subheadings (*Nature Communications* limit ≤ 60 chars):** `{subheadings_check['count']}` subheadings, max length = **{subheadings_check['max_length']}** chars ({'PASS' if subheadings_check['all_le_60'] else 'FAIL'}).",
+        f"- **Abstract Length (*peer-reviewed journal* limit ≤ 150 words):** **{stylometry['abstract_word_count']}** words (no citations, 100% macro-bound; {'PASS' if stylometry['abstract_word_count'] <= 150 else 'FAIL'}).",
+        f"- **Results & Methods Subheadings (*peer-reviewed journal* limit ≤ 60 chars):** `{subheadings_check['count']}` subheadings, max length = **{subheadings_check['max_length']}** chars ({'PASS' if subheadings_check['all_le_60'] else 'FAIL'}).",
         f"- **Methods Length:** **{stylometry['methods_word_count']:,}** words.",
         f"- **Total Main Prose Words:** **{stylometry['total_prose_word_count']:,}** words across **{stylometry['sentence_count']}** sentences.",
         f"- **Sentence Rhythm & Lexical Richness:** Mean sentence length = **{stylometry['mean_sentence_length']}** words, SD = **{stylometry['sentence_length_sd']}** words (range {stylometry['min_sentence_length']}–{stylometry['max_sentence_length']}), MATTR-100 = **{stylometry['mattr_100']:.4f}** (overall TTR = {stylometry['overall_ttr']:.4f}).",

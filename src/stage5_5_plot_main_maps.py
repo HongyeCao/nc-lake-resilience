@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Stage 5.5: Six Map-First Nature Communications Main Figures (Figs. 1–6).
+Stage 5.5: Six Map-First peer-reviewed journal Main Figures (Figs. 1–6).
 
 Design Architecture:
   - Exact 183 mm double-column width; adaptive heights (152–176 mm).

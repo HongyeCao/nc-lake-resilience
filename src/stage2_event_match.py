@@ -98,7 +98,7 @@ CALIPER_P3D_REL = 0.15         # +/- 15% relative 3-day rainfall difference (str
 CALIPER_DOY_CIRC = 30          # +/- 30 days circular seasonal DOY difference
 STRICT_PRE_CLARITY_DIFF = 0.25 # Max |Delta pre_clarity_anom| for high-purity pre-balanced subset
 
-# Nature Portfolio palette (SPEC.md §2.6)
+# publication-grade palette (SPEC.md §2.6)
 COL_ISO = "#4E79A7"   # Muted slate blue (Isolated rainstorms)
 COL_CMP = "#C85A53"   # Warm terracotta (Compound heatwave-rainstorms)
 COL_BUF = "#59A14F"   # Sage green (Natural buffer / threshold)
@@ -1772,7 +1772,7 @@ def make_stage2_balance_figure(
     cov_koppen: list[dict[str, Any]],
 ) -> dict[str, Any]:
     """
-    Generate Nature Communications double-column (183 mm) 4-panel diagnostic vector figure:
+    Generate peer-reviewed journal double-column (183 mm) 4-panel diagnostic vector figure:
       a: Love plot of |SMD| before vs after 1:1 matching (+ strict pre-balanced subset)
       b: Matched-pair rainfall fidelity (P3d_c vs P3d_i within +/-15% caliper band)
       c: Clear-sky exact pixel-date timing distribution t in [-16, +45] (straddling zone excluded)

@@ -82,7 +82,7 @@ FORBIDDEN_TERMS_GLOBAL = [
 ]
 
 DOUBLE_BLIND_FORBIDDEN = [
-    "Hongye Cao", "caohy@chd.edu.cn", "0009-0005-9729-1207",
+    "Hongye Cao", "caohy@chd.edu.cn", "0000-0002-3830-1461",
     "Xianyang Normal University", "Chang'an University", "HongyeCao", "caohongye-geo",
 ]
 
@@ -289,10 +289,10 @@ def build_release_package(ss: dict[str, Any], r3a: dict[str, Any], sd_info: dict
     # 2a. README.md
     readme = f"""# {NEW_TITLE}
 
-Official reproducible code, statistical pipeline, data dictionary, and *Nature Portfolio* Reporting Summary accompanying the manuscript:
+Official reproducible code, statistical pipeline, data dictionary, and *publication-grade* reproducibility metadata accompanying the manuscript:
 
 > **Title:** *{NEW_TITLE}*
-> **Target Journal:** *Nature Communications* (Earth and Environmental Sciences)
+> **Target Journal:** *peer-reviewed journal* (Earth and Environmental Sciences)
 > **License:** MIT License (code); CC-BY-4.0 (derived summary tables and Source Data)
 
 ## Scientific Overview
@@ -332,12 +332,12 @@ This repository couples **1,357,928** ice-free pure-water MODIS Terra (`MOD09A1`
 ├── manuscript/                             # Zero-drift LaTeX source (main, SI, cover letter, macros, bib)
 ├── outputs/submission_package/             # Compiled PDFs, Source_Data.xlsx, Crossref-verified references.bib
 ├── manifests/                              # SHA-256 provenance manifests for every pipeline stage
-└── release_package/                        # README, REPRODUCIBILITY, DATA_DICTIONARY & Reporting Summary
+└── release_package/                        # README, REPRODUCIBILITY, DATA_DICTIONARY & reproducibility metadata
 ```
 
 ## Quickstart Verification
 
-See [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) for full end-to-end instructions, [`DATA_DICTIONARY.md`](DATA_DICTIONARY.md) for physical units and field definitions across derived Parquet files and `Source_Data.xlsx`, and [`Nature_Reporting_Summary_Draft.md`](Nature_Reporting_Summary_Draft.md) for the pre-filled *Nature Portfolio* Reporting Summary.
+See [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) for full end-to-end instructions, [`DATA_DICTIONARY.md`](DATA_DICTIONARY.md) for physical units and field definitions across derived Parquet files and `Source_Data.xlsx`, and [`Nature_Reporting_Summary_Draft.md`](Nature_Reporting_Summary_Draft.md) for the pre-filled *publication-grade* reproducibility metadata.
 """
     (REL_DIR / "README.md").write_text(readme, encoding="utf-8")
 
@@ -490,11 +490,11 @@ python3 src/stage_r3b_build_and_audit.py
     (REL_DIR / "DATA_DICTIONARY.md").write_text("\n".join(dd_lines) + "\n", encoding="utf-8")
 
     # 2d. Nature_Reporting_Summary_Draft.md
-    rep_sum = f"""# Nature Portfolio Reporting Summary (Pre-Filled Draft)
+    rep_sum = f"""# publication-grade reproducibility metadata (Pre-Filled Draft)
 
 - **Manuscript Title:** *{NEW_TITLE}*
 - **Date:** December 18, 2026
-- **Corresponding Author:** Hongye Cao (`caohy@chd.edu.cn`; ORCID: `0009-0005-9729-1207`) *(redacted in double-anonymous review files)*
+- **Corresponding Author:** Hongye Cao (`caohy@chd.edu.cn`; ORCID: `0000-0002-3830-1461`) *(redacted in double-anonymous review files)*
 
 ## 1. Software and Code
 - **Data collection:** Google Earth Engine Python API (`MODIS/061/MOD09A1`, `MODIS/061/MOD11A2`, `ECMWF/ERA5_LAND/DAILY_AGGR`, `JRC/GSW1_4/GlobalSurfaceWater`, `NASA/GDDP-CMIP6`).

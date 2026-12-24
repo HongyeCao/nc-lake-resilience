@@ -17,7 +17,7 @@ Strict Engineering Guardrails (SPEC.md):
     Delta Z_SD,vis* (zero NIR) and original full-band Delta Z_SD,sat* side-by-side.
   - Lake-clustered CR1 robust standard errors across all regressions.
   - Exact SHA-256 provenance manifest (manifests/stage3b_manifest.json).
-  - Unclipped Nature Communications 183 mm vector figure verified by PyMuPDF.
+  - Unclipped peer-reviewed journal 183 mm vector figure verified by PyMuPDF.
   - HARD STOP at Stage 3B gate (does NOT execute Stages 4-6).
 """
 
@@ -100,7 +100,7 @@ RECOVERY_THRESHOLD = -0.10
 N_BOOT = 1000
 BOOT_SEED = 20260303
 
-# Nature Portfolio palette (SPEC.md Section 2.6)
+# publication-grade palette (SPEC.md Section 2.6)
 COL_ISO = "#4E79A7"      # Muted slate blue
 COL_CMP = "#C85A53"      # Warm terracotta
 COL_BUF = "#59A14F"      # Sage green
@@ -2809,7 +2809,7 @@ def make_stage3b_figure(
 ) -> dict[str, Any]:
     """
     Generate 4-panel Stage 3B verification vector figure (183 mm double-column
-    Nature Communications layout, Arial/Helvetica 7-8 pt, bold lowercase a-d):
+    peer-reviewed journal layout, Arial/Helvetica 7-8 pt, bold lowercase a-d):
       a: Dual-index & in-situ post-storm clarity trajectories (5-day bins, TWFE)
       b: Thermal regime-reversal curve (T_ann vs Lag effect) + 1,000-boot 95% CI
       c: Watershed natural buffer curve (ws_nat_veg_frac in warm regime) + 95% CI

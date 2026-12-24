@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Shared Nature Communications visual styling, colorblind-safe Morandi palette,
+Shared peer-reviewed journal visual styling, colorblind-safe Morandi palette,
 and strict PyMuPDF vector layout audit utilities for Stage 5 figures.
 """
 
@@ -18,7 +18,7 @@ import numpy as np
 import pymupdf
 
 # ---------------------------------------------------------------------------
-# Nature Communications dimensions (mm -> inches)
+# peer-reviewed journal dimensions (mm -> inches)
 # ---------------------------------------------------------------------------
 MM_TO_INCH = 1.0 / 25.4
 DOUBLE_COL_MM = 183.0
@@ -27,7 +27,7 @@ DOUBLE_COL_IN = DOUBLE_COL_MM * MM_TO_INCH  # 7.20472 in (~518.74 pt)
 SINGLE_COL_IN = SINGLE_COL_MM * MM_TO_INCH  # 3.50394 in (~252.28 pt)
 
 # ---------------------------------------------------------------------------
-# Low-saturation Morandi / Colorblind-safe Nature Portfolio palette
+# Low-saturation Morandi / Colorblind-safe publication-grade palette
 # ---------------------------------------------------------------------------
 PALETTE = {
     "isolated": "#4E79A7",        # muted slate blue (isolated rainstorm)
@@ -71,7 +71,7 @@ KOPPEN_COLORS = {
 
 
 def apply_nature_style() -> None:
-    """Apply Nature Communications publication typography and vector export defaults."""
+    """Apply peer-reviewed journal publication typography and vector export defaults."""
     mpl.rcParams.update({
         "font.family": "sans-serif",
         "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans"],

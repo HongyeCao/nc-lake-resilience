@@ -135,7 +135,7 @@ REFRACTORY_GAP_DAYS = 17  # Validated on ERA5-Land vs Stage 2 (r=0.791 cmp, r=0.
 N_PARAM_DRAWS = 1000
 PARAM_SEED = 202604
 
-# Colorblind-safe Nature Portfolio palette (SPEC.md Section 2.6)
+# Colorblind-safe publication-grade palette (SPEC.md Section 2.6)
 COL_COLD = "#4E79A7"     # Muted slate blue (Cold-buffered / SSP2-4.5)
 COL_WARM = "#C85A53"     # Warm terracotta (Persistent vulnerable / SSP5-8.5)
 COL_FLIP = "#E69F00"     # Warm amber-ochre (Newly flipped regime-crossing hotspots)
@@ -2270,7 +2270,7 @@ def write_stage4_report(stats_all: dict[str, Any], fig_audit: dict[str, Any]) ->
         f"- **Vector PDF:** `{fig_audit['pdf_path']}` ({fig_audit['page_size_pt'][0]} × {fig_audit['page_size_pt'][1]} pt) | **300 DPI PNG:** `{fig_audit['png_path']}`",
         f"- **PyMuPDF Automated Bounding-Box Audit:** **{'PASSED' if fig_audit['passed'] else 'FAILED'}** (clipped words: `{len(fig_audit['clipped_words'])}`, overlapping text lines: `{len(fig_audit['overlapping_lines'])}`).",
         "",
-        "> **HARD STOP (Stage 4 Gate):** All CMIP6 server-side ensemble metrics, regime-crossing hotspot tables, bounded restoration uncertainty propagations, SHA-256 manifest, and 4-panel verification figure are complete. Awaiting human review before launching Stage 5 (Nature Communications publication figures & `Source_Data.xlsx`).",
+        "> **HARD STOP (Stage 4 Gate):** All CMIP6 server-side ensemble metrics, regime-crossing hotspot tables, bounded restoration uncertainty propagations, SHA-256 manifest, and 4-panel verification figure are complete. Awaiting human review before launching Stage 5 (peer-reviewed journal publication figures & `Source_Data.xlsx`).",
     ])
     REPORT_OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"[OK] Wrote {REPORT_OUT}", flush=True)

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Stage 5 — Module 3: Nature Communications Publication-Grade Extended Data Figures (ED Figs. 1–6).
+Stage 5 — Module 3: peer-reviewed journal Publication-Grade Extended Data Figures (ED Figs. 1–6).
 
 Specifications:
   - Double-column width = 183 mm (7.2047 in) for all 6 Extended Data figures.
